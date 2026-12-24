@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FB.API/FB.API.csproj" />
+  <Project Path="FB.APPLICATION/FB.APPLICATION.csproj" />
+  <Project Path="FB.DOMAIN/FB.DOMAIN.csproj" />
+  <Project Path="FB.INFRASTRUCTURE/FB.INFRASTRUCTURE.csproj" />
+</Solution>

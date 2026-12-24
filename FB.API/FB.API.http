@@ -1,0 +1,6 @@
+@FB.API_HostAddress = http://localhost:5042
+
+GET {{FB.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
